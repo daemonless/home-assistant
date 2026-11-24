@@ -1,11 +1,11 @@
 {
-  "generated": "2026-11-17T00:35:04Z",
+  "generated": "2026-11-24T03:19:09Z",
   "image": "home-assistant",
   "tags": {
     "latest": {
-      "app_version": "2026.11.2",
+      "app_version": "2026.11.3",
       "arch": "amd64",
-      "generated": "2026-11-17T00:30:14Z",
+      "generated": "2026-11-24T03:14:21Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -56,7 +56,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-clibs-dev",
-            "version": "15.1p5"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -182,7 +182,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-openssl-dev",
-            "version": "15.1p4"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -620,14 +620,14 @@
               "GPLv2"
             ],
             "name": "liblz4",
-            "version": "1.10.0_2,1"
+            "version": "1.11.1,1"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "libnghttp2",
-            "version": "1.70.0"
+            "version": "1.71.0"
           },
           {
             "licenses": [
@@ -757,7 +757,7 @@
               "BSD3CLAUSE"
             ],
             "name": "p11-kit",
-            "version": "0.26.5_1"
+            "version": "0.26.6"
           },
           {
             "licenses": [
@@ -771,7 +771,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.9.0"
+            "version": "2.9.2"
           },
           {
             "licenses": [
@@ -1514,7 +1514,7 @@
           {
             "name": "aioamazondevices",
             "purl": "",
-            "version": "17.2.7"
+            "version": "17.3.2"
           },
           {
             "name": "aioambient",
@@ -2124,7 +2124,7 @@
           {
             "name": "aiovodafone",
             "purl": "",
-            "version": "3.3.11"
+            "version": "3.3.14"
           },
           {
             "name": "aiowaqi",
@@ -2139,7 +2139,7 @@
           {
             "name": "aiowebostv",
             "purl": "",
-            "version": "1.1.0"
+            "version": "1.1.1"
           },
           {
             "name": "aiowithings",
@@ -2244,7 +2244,7 @@
           {
             "name": "annotated-doc",
             "purl": "",
-            "version": "0.0.6"
+            "version": "0.0.7"
           },
           {
             "name": "annotated-types",
@@ -2334,7 +2334,7 @@
           {
             "name": "argcomplete",
             "purl": "",
-            "version": "3.7.2"
+            "version": "3.8.0"
           },
           {
             "name": "arris-tg2492lg",
@@ -2849,7 +2849,7 @@
           {
             "name": "cachetools",
             "purl": "",
-            "version": "7.3.2"
+            "version": "7.3.3"
           },
           {
             "name": "casttube",
@@ -2869,7 +2869,7 @@
           {
             "name": "certifi",
             "purl": "",
-            "version": "2026.10.23"
+            "version": "2026.11.20"
           },
           {
             "name": "cffi",
@@ -3024,7 +3024,7 @@
           {
             "name": "coverage",
             "purl": "",
-            "version": "7.17.3"
+            "version": "7.17.5"
           },
           {
             "name": "crc",
@@ -3109,7 +3109,7 @@
           {
             "name": "dateparser",
             "purl": "",
-            "version": "1.5.0"
+            "version": "1.5.1"
           },
           {
             "name": "dbus-fast",
@@ -3284,7 +3284,7 @@
           {
             "name": "earn-e-p1",
             "purl": "",
-            "version": "0.3.0"
+            "version": "0.4.2"
           },
           {
             "name": "easyenergy",
@@ -3494,7 +3494,7 @@
           {
             "name": "exceptiongroup",
             "purl": "",
-            "version": "1.3.1"
+            "version": "1.3.2"
           },
           {
             "name": "faadelays",
@@ -3824,7 +3824,7 @@
           {
             "name": "google-auth",
             "purl": "",
-            "version": "2.62.2"
+            "version": "2.63.1"
           },
           {
             "name": "google-auth-httplib2",
@@ -4164,7 +4164,7 @@
           {
             "name": "home-assistant-frontend",
             "purl": "",
-            "version": "20261028.6"
+            "version": "20261028.8"
           },
           {
             "name": "home-assistant-intents",
@@ -4174,7 +4174,7 @@
           {
             "name": "homeassistant",
             "purl": "",
-            "version": "2026.11.2"
+            "version": "2026.11.3"
           },
           {
             "name": "homekit-audio-proxy",
@@ -4279,7 +4279,7 @@
           {
             "name": "hydropeak-opendata",
             "purl": "",
-            "version": "0.2.0"
+            "version": "0.3.0"
           },
           {
             "name": "hyperframe",
@@ -4459,7 +4459,7 @@
           {
             "name": "iometer",
             "purl": "",
-            "version": "1.0.3"
+            "version": "1.0.2"
           },
           {
             "name": "iottycloud",
@@ -4599,7 +4599,7 @@
           {
             "name": "jsonrpc-async",
             "purl": "",
-            "version": "2.1.3"
+            "version": "2.2.0"
           },
           {
             "name": "jsonrpc-base",
@@ -4964,7 +4964,7 @@
           {
             "name": "mechanize",
             "purl": "",
-            "version": "0.4.10"
+            "version": "0.4.11"
           },
           {
             "name": "medcom-ble",
@@ -5024,7 +5024,7 @@
           {
             "name": "midea-local",
             "purl": "",
-            "version": "15.2.0"
+            "version": "15.2.1"
           },
           {
             "name": "mill_local",
@@ -5059,7 +5059,7 @@
           {
             "name": "modbus-connection",
             "purl": "",
-            "version": "4.12.7"
+            "version": "4.12.8"
           },
           {
             "name": "moehlenhoff-alpha2",
@@ -5634,7 +5634,7 @@
           {
             "name": "platformdirs",
             "purl": "",
-            "version": "4.14.5"
+            "version": "4.14.8"
           },
           {
             "name": "plexauth",
@@ -5689,7 +5689,7 @@
           {
             "name": "prettytable",
             "purl": "",
-            "version": "3.18.0"
+            "version": "3.19.0"
           },
           {
             "name": "probatio",
@@ -6229,7 +6229,7 @@
           {
             "name": "pydrawise",
             "purl": "",
-            "version": "2026.10.1"
+            "version": "2026.11.0"
           },
           {
             "name": "pydroid-ipcam",
@@ -7339,7 +7339,7 @@
           {
             "name": "python-socks",
             "purl": "",
-            "version": "3.2.1"
+            "version": "3.2.2"
           },
           {
             "name": "python-songpal",
@@ -7634,7 +7634,7 @@
           {
             "name": "regex",
             "purl": "",
-            "version": "2026.11.15"
+            "version": "2026.11.23"
           },
           {
             "name": "renault-api",
@@ -7819,7 +7819,7 @@
           {
             "name": "selenium",
             "purl": "",
-            "version": "4.52.0"
+            "version": "4.54.0"
           },
           {
             "name": "semver",
@@ -8089,7 +8089,7 @@
           {
             "name": "soupsieve",
             "purl": "",
-            "version": "4.1.1"
+            "version": "4.1.3"
           },
           {
             "name": "speak2mary",
@@ -8144,7 +8144,7 @@
           {
             "name": "sse-starlette",
             "purl": "",
-            "version": "3.7.0"
+            "version": "3.7.1"
           },
           {
             "name": "standard-aifc",
@@ -8304,7 +8304,7 @@
           {
             "name": "telnetlib3",
             "purl": "",
-            "version": "5.0.2"
+            "version": "5.0.3"
           },
           {
             "name": "teltasync",
@@ -8559,7 +8559,7 @@
           {
             "name": "typeguard",
             "purl": "",
-            "version": "4.6.0"
+            "version": "4.6.1"
           },
           {
             "name": "typer",
@@ -8574,7 +8574,7 @@
           {
             "name": "types-pytz",
             "purl": "",
-            "version": "2026.6.0.20261031"
+            "version": "2026.6.0.20261122"
           },
           {
             "name": "typing-inspect",
@@ -8644,7 +8644,7 @@
           {
             "name": "unicode-rbnf",
             "purl": "",
-            "version": "2.5.0"
+            "version": "2.5.1"
           },
           {
             "name": "unifi-discovery",
@@ -8799,7 +8799,7 @@
           {
             "name": "vizaio",
             "purl": "",
-            "version": "0.7.0"
+            "version": "0.7.1"
           },
           {
             "name": "vobject",
@@ -8869,7 +8869,7 @@
           {
             "name": "wcwidth",
             "purl": "",
-            "version": "0.9.4"
+            "version": "0.9.5"
           },
           {
             "name": "weatherflow4py",
@@ -9004,7 +9004,7 @@
           {
             "name": "xlsxwriter",
             "purl": "",
-            "version": "3.3.1"
+            "version": "3.3.4"
           },
           {
             "name": "xmlschema",
@@ -9024,7 +9024,7 @@
           {
             "name": "yagrc",
             "purl": "",
-            "version": "1.1.3"
+            "version": "1.1.4"
           },
           {
             "name": "yalesmartalarmclient",
@@ -9212,7 +9212,7 @@
           {
             "name": "aes",
             "purl": "",
-            "version": "0.9.3"
+            "version": "0.9.4"
           },
           {
             "name": "aho-corasick",
@@ -9277,7 +9277,7 @@
           {
             "name": "anyhow",
             "purl": "",
-            "version": "1.0.104"
+            "version": "1.0.105"
           },
           {
             "name": "api-list-common",
@@ -9357,7 +9357,7 @@
           {
             "name": "bitflags",
             "purl": "",
-            "version": "1.3.2"
+            "version": "2.13.2"
           },
           {
             "name": "block-buffer",
@@ -9382,7 +9382,7 @@
           {
             "name": "bumpalo",
             "purl": "",
-            "version": "3.20.3"
+            "version": "3.20.4"
           },
           {
             "name": "byteorder",
@@ -9392,7 +9392,7 @@
           {
             "name": "bytes",
             "purl": "",
-            "version": "1.12.1"
+            "version": "1.12.2"
           },
           {
             "name": "bzip2",
@@ -9417,7 +9417,7 @@
           {
             "name": "cc",
             "purl": "",
-            "version": "1.9.0"
+            "version": "1.11.3"
           },
           {
             "name": "cfb",
@@ -9467,7 +9467,7 @@
           {
             "name": "clap",
             "purl": "",
-            "version": "4.6.7"
+            "version": "4.6.9"
           },
           {
             "name": "clap_builder",
@@ -9477,12 +9477,12 @@
           {
             "name": "clap_derive",
             "purl": "",
-            "version": "4.6.7"
+            "version": "4.6.9"
           },
           {
             "name": "clap_lex",
             "purl": "",
-            "version": "1.1.1"
+            "version": "1.1.2"
           },
           {
             "name": "colorchoice",
@@ -9507,7 +9507,12 @@
           {
             "name": "const-oid",
             "purl": "",
-            "version": "0.10.2"
+            "version": "0.10.3"
+          },
+          {
+            "name": "constant_time_eq",
+            "purl": "",
+            "version": "0.6.1"
           },
           {
             "name": "core",
@@ -9562,7 +9567,7 @@
           {
             "name": "crc32fast",
             "purl": "",
-            "version": "1.5.3"
+            "version": "1.5.5"
           },
           {
             "name": "criterion",
@@ -9623,21 +9628,6 @@
             "name": "debpkg",
             "purl": "",
             "version": "0.6.0"
-          },
-          {
-            "name": "defmt",
-            "purl": "",
-            "version": "1.2.0"
-          },
-          {
-            "name": "defmt-macros",
-            "purl": "",
-            "version": "1.2.0"
-          },
-          {
-            "name": "defmt-parser",
-            "purl": "",
-            "version": "1.1.0"
           },
           {
             "name": "der",
@@ -9702,12 +9692,12 @@
           {
             "name": "env_filter",
             "purl": "",
-            "version": "2.0.0"
+            "version": "2.1.0"
           },
           {
             "name": "env_logger",
             "purl": "",
-            "version": "0.11.11"
+            "version": "0.11.12"
           },
           {
             "name": "equivalent",
@@ -9717,7 +9707,7 @@
           {
             "name": "errno",
             "purl": "",
-            "version": "0.3.14"
+            "version": "0.3.15"
           },
           {
             "name": "escape8259",
@@ -9742,7 +9732,7 @@
           {
             "name": "filetime",
             "purl": "",
-            "version": "0.2.29"
+            "version": "0.2.30"
           },
           {
             "name": "find-msvc-tools",
@@ -9752,7 +9742,7 @@
           {
             "name": "flate2",
             "purl": "",
-            "version": "1.1.10"
+            "version": "1.1.11"
           },
           {
             "name": "fnv",
@@ -9767,7 +9757,7 @@
           {
             "name": "form_urlencoded",
             "purl": "",
-            "version": "1.2.2"
+            "version": "1.2.3"
           },
           {
             "name": "fortanix-sgx-abi",
@@ -9952,37 +9942,37 @@
           {
             "name": "icu_collections",
             "purl": "",
-            "version": "2.3.0"
+            "version": "2.4.0"
           },
           {
             "name": "icu_locale_core",
             "purl": "",
-            "version": "2.3.0"
+            "version": "2.4.0"
           },
           {
             "name": "icu_normalizer",
             "purl": "",
-            "version": "2.3.0"
+            "version": "2.4.0"
           },
           {
             "name": "icu_normalizer_data",
             "purl": "",
-            "version": "2.3.0"
+            "version": "2.4.0"
           },
           {
             "name": "icu_properties",
             "purl": "",
-            "version": "2.3.0"
+            "version": "2.4.0"
           },
           {
             "name": "icu_properties_data",
             "purl": "",
-            "version": "2.3.0"
+            "version": "2.4.0"
           },
           {
             "name": "icu_provider",
             "purl": "",
-            "version": "2.3.1"
+            "version": "2.4.0"
           },
           {
             "name": "id-arena",
@@ -10022,7 +10012,7 @@
           {
             "name": "inout",
             "purl": "",
-            "version": "0.2.5"
+            "version": "0.2.6"
           },
           {
             "name": "intrinsic-test",
@@ -10057,22 +10047,22 @@
           {
             "name": "itoa",
             "purl": "",
-            "version": "1.0.18"
+            "version": "1.0.19"
           },
           {
             "name": "jiff",
             "purl": "",
-            "version": "0.2.38"
+            "version": "1.0.2"
           },
           {
             "name": "jiff-core",
             "purl": "",
-            "version": "0.1.1"
+            "version": "1.0.1"
           },
           {
             "name": "jiff-static",
             "purl": "",
-            "version": "0.2.38"
+            "version": "1.0.2"
           },
           {
             "name": "jni",
@@ -10102,7 +10092,7 @@
           {
             "name": "js-sys",
             "purl": "",
-            "version": "0.3.106"
+            "version": "0.3.107"
           },
           {
             "name": "leb128fmt",
@@ -10112,7 +10102,7 @@
           {
             "name": "libbz2-rs-sys",
             "purl": "",
-            "version": "0.2.5"
+            "version": "0.2.7"
           },
           {
             "name": "libc",
@@ -10162,7 +10152,7 @@
           {
             "name": "log",
             "purl": "",
-            "version": "0.4.34"
+            "version": "0.4.35"
           },
           {
             "name": "lru-slab",
@@ -10172,7 +10162,7 @@
           {
             "name": "lzma-rust2",
             "purl": "",
-            "version": "0.23.0"
+            "version": "0.25.0"
           },
           {
             "name": "lzma-sys",
@@ -10207,7 +10197,7 @@
           {
             "name": "mio",
             "purl": "",
-            "version": "1.2.4"
+            "version": "1.2.5"
           },
           {
             "name": "moto-rt",
@@ -10222,7 +10212,7 @@
           {
             "name": "nix",
             "purl": "",
-            "version": "0.31.3"
+            "version": "0.32.0"
           },
           {
             "name": "no-panic",
@@ -10257,7 +10247,7 @@
           {
             "name": "openssl-probe",
             "purl": "",
-            "version": "0.2.1"
+            "version": "0.2.2"
           },
           {
             "name": "option-ext",
@@ -10292,7 +10282,7 @@
           {
             "name": "pin-project-lite",
             "purl": "",
-            "version": "0.2.17"
+            "version": "0.2.18"
           },
           {
             "name": "pkg-config",
@@ -10432,7 +10422,7 @@
           {
             "name": "rand",
             "purl": "",
-            "version": "0.10.3"
+            "version": "0.10.4"
           },
           {
             "name": "rand_chacha",
@@ -10447,7 +10437,7 @@
           {
             "name": "rand_pcg",
             "purl": "",
-            "version": "0.10.2"
+            "version": "0.10.3"
           },
           {
             "name": "rand_xorshift",
@@ -10477,17 +10467,17 @@
           {
             "name": "regex",
             "purl": "",
-            "version": "1.13.1"
+            "version": "1.13.2"
           },
           {
             "name": "regex-automata",
             "purl": "",
-            "version": "0.4.18"
+            "version": "0.4.19"
           },
           {
             "name": "regex-syntax",
             "purl": "",
-            "version": "0.8.11"
+            "version": "0.8.12"
           },
           {
             "name": "reqwest",
@@ -10542,7 +10532,7 @@
           {
             "name": "rustix",
             "purl": "",
-            "version": "1.1.5"
+            "version": "1.1.6"
           },
           {
             "name": "rustls",
@@ -10557,7 +10547,7 @@
           {
             "name": "rustls-pki-types",
             "purl": "",
-            "version": "1.15.1"
+            "version": "1.16.0"
           },
           {
             "name": "rustls-platform-verifier",
@@ -10572,7 +10562,7 @@
           {
             "name": "rustls-webpki",
             "purl": "",
-            "version": "0.103.16"
+            "version": "0.103.17"
           },
           {
             "name": "rustversion",
@@ -10622,7 +10612,7 @@
           {
             "name": "selenium-manager",
             "purl": "",
-            "version": "0.4.52"
+            "version": "0.4.54"
           },
           {
             "name": "semver",
@@ -10657,7 +10647,7 @@
           {
             "name": "serde_spanned",
             "purl": "",
-            "version": "1.1.2"
+            "version": "1.1.3"
           },
           {
             "name": "serde_urlencoded",
@@ -10682,7 +10672,7 @@
           {
             "name": "sevenz-rust2",
             "purl": "",
-            "version": "0.24.1"
+            "version": "0.25.0"
           },
           {
             "name": "sha1",
@@ -10737,7 +10727,7 @@
           {
             "name": "smallvec",
             "purl": "",
-            "version": "1.16.3"
+            "version": "1.16.6"
           },
           {
             "name": "socket2",
@@ -10882,7 +10872,7 @@
           {
             "name": "tinystr",
             "purl": "",
-            "version": "0.8.4"
+            "version": "0.8.5"
           },
           {
             "name": "tinytemplate",
@@ -10897,7 +10887,7 @@
           {
             "name": "tokio",
             "purl": "",
-            "version": "1.54.0"
+            "version": "1.54.1"
           },
           {
             "name": "tokio-macros",
@@ -10912,22 +10902,22 @@
           {
             "name": "toml",
             "purl": "",
-            "version": "1.1.8+spec-1.1.0"
+            "version": "1.2.2+spec-1.1.0"
           },
           {
             "name": "toml_datetime",
             "purl": "",
-            "version": "1.1.2+spec-1.1.0"
+            "version": "1.1.3+spec-1.1.0"
           },
           {
             "name": "toml_parser",
             "purl": "",
-            "version": "1.1.5+spec-1.1.0"
+            "version": "1.1.6+spec-1.1.0"
           },
           {
             "name": "toml_writer",
             "purl": "",
-            "version": "1.1.3+spec-1.1.0"
+            "version": "1.2.0+spec-1.1.0"
           },
           {
             "name": "tower",
@@ -10977,7 +10967,7 @@
           {
             "name": "typed-path",
             "purl": "",
-            "version": "0.12.4"
+            "version": "0.13.0"
           },
           {
             "name": "typenum",
@@ -11032,17 +11022,22 @@
           {
             "name": "url",
             "purl": "",
-            "version": "2.5.8"
+            "version": "2.5.9"
           },
           {
             "name": "utf8_iter",
             "purl": "",
-            "version": "1.0.4"
+            "version": "1.1.0"
           },
           {
             "name": "utf8parse",
             "purl": "",
             "version": "0.2.2"
+          },
+          {
+            "name": "utf_types",
+            "purl": "",
+            "version": "1.0.0"
           },
           {
             "name": "util",
@@ -11052,7 +11047,7 @@
           {
             "name": "uuid",
             "purl": "",
-            "version": "1.28.0"
+            "version": "1.29.3"
           },
           {
             "name": "version_check",
@@ -11072,7 +11067,7 @@
           {
             "name": "walkdir",
             "purl": "",
-            "version": "2.5.0"
+            "version": "2.5.1"
           },
           {
             "name": "want",
@@ -11102,27 +11097,27 @@
           {
             "name": "wasm-bindgen",
             "purl": "",
-            "version": "0.2.129"
+            "version": "0.2.130"
           },
           {
             "name": "wasm-bindgen-futures",
             "purl": "",
-            "version": "0.4.79"
+            "version": "0.4.80"
           },
           {
             "name": "wasm-bindgen-macro",
             "purl": "",
-            "version": "0.2.129"
+            "version": "0.2.130"
           },
           {
             "name": "wasm-bindgen-macro-support",
             "purl": "",
-            "version": "0.2.129"
+            "version": "0.2.130"
           },
           {
             "name": "wasm-bindgen-shared",
             "purl": "",
-            "version": "0.2.129"
+            "version": "0.2.130"
           },
           {
             "name": "wasm-encoder",
@@ -11147,7 +11142,7 @@
           {
             "name": "web-sys",
             "purl": "",
-            "version": "0.3.106"
+            "version": "0.3.107"
           },
           {
             "name": "web-time",
@@ -11157,12 +11152,12 @@
           {
             "name": "webpki-root-certs",
             "purl": "",
-            "version": "1.0.10"
+            "version": "1.0.12"
           },
           {
             "name": "webpki-roots",
             "purl": "",
-            "version": "1.0.10"
+            "version": "1.0.12"
           },
           {
             "name": "which",
@@ -11272,7 +11267,7 @@
           {
             "name": "winnow",
             "purl": "",
-            "version": "1.0.4"
+            "version": "1.0.5"
           },
           {
             "name": "wit-bindgen",
@@ -11317,7 +11312,7 @@
           {
             "name": "xattr",
             "purl": "",
-            "version": "1.6.1"
+            "version": "1.7.0"
           },
           {
             "name": "xml",
@@ -11347,7 +11342,7 @@
           {
             "name": "yoke",
             "purl": "",
-            "version": "0.8.3"
+            "version": "0.8.4"
           },
           {
             "name": "yoke-derive",
@@ -11357,12 +11352,12 @@
           {
             "name": "zerocopy",
             "purl": "",
-            "version": "0.8.63"
+            "version": "0.8.64"
           },
           {
             "name": "zerocopy-derive",
             "purl": "",
-            "version": "0.8.63"
+            "version": "0.8.64"
           },
           {
             "name": "zerofrom",
@@ -11377,7 +11372,7 @@
           {
             "name": "zeroize",
             "purl": "",
-            "version": "1.9.1"
+            "version": "1.9.2"
           },
           {
             "name": "zeroize_derive",
@@ -11392,17 +11387,17 @@
           {
             "name": "zerovec",
             "purl": "",
-            "version": "0.11.8"
+            "version": "0.11.9"
           },
           {
             "name": "zerovec-derive",
             "purl": "",
-            "version": "0.11.6"
+            "version": "0.11.7"
           },
           {
             "name": "zip",
             "purl": "",
-            "version": "9.0.5"
+            "version": "9.8.1"
           },
           {
             "name": "zlib-rs",
@@ -11432,7 +11427,7 @@
           {
             "name": "zstd-sys",
             "purl": "",
-            "version": "2.1.2+zstd.1.5.7"
+            "version": "2.1.3+zstd.1.5.7"
           }
         ]
       },
@@ -11446,8 +11441,8 @@
         "php": 0,
         "python": 1618,
         "ruby": 0,
-        "rust": 448,
-        "total": 2229
+        "rust": 447,
+        "total": 2228
       }
     }
   }
