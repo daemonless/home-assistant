@@ -17,12 +17,8 @@ Open source home automation that puts local control and privacy first.
 | **Source** | [https://github.com/daemonless/home-assistant](https://github.com/daemonless/home-assistant) |
 | **Website** | [https://www.home-assistant.io/](https://www.home-assistant.io/) |
 
-## Version Tags
-| Tag | Description | Best For |
-| :--- | :--- | :--- |
-| `latest` | **Upstream Binary**. Built from official release. | Most users — recommended. |
-
 ## Prerequisites
+
 Before deploying, ensure your host environment is ready. See the [Quick Start Guide](https://daemonless.io/guides/quick-start) for host setup instructions.
 
 ## Deployment
@@ -116,6 +112,14 @@ Save the files above, then run `appjail-director up`.
 
 
 
+### Fjord
+
+Install and manage **Home Assistant** on FreeBSD with [fjord](https://fjord.daemonless.io):
+
+```bash
+fjord install home-assistant
+```
+
 ### Bastille
 
 > [!WARNING]
@@ -154,6 +158,11 @@ Save as `bastille-compose.yml`, then run `bastille up`.
 | Path | Description |
 |------|-------------|
 | `/config` | Configuration directory |
+
+## Version Tags
+| Tag | Description | Best For |
+| :--- | :--- | :--- |
+| `latest` | **Upstream Binary**. Built from official release. | Most users — recommended. |
 
 **Architectures:** amd64
 **User:** `bsd` (UID/GID via PUID/PGID, defaults to 1000:1000)
