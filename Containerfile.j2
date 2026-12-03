@@ -46,13 +46,17 @@ RUN pkg update && \
     ln -s /usr/local/bin/gmake /usr/local/bin/make
 
 # Fetch go2rtc FreeBSD binary
+ARG FREEBSD_ARCH=amd64
 RUN GO2RTC_VERSION=$(fetch -qo - "https://api.github.com/repos/AlexxIT/go2rtc/releases/latest" | \
         sed -n 's/.*"tag_name": *"\([^"]*\)".*/\1/p') && \
-    fetch -o /tmp/go2rtc.zip \
-        "https://github.com/AlexxIT/go2rtc/releases/download/${GO2RTC_VERSION}/go2rtc_freebsd_amd64.zip" && \
-    unzip -o /tmp/go2rtc.zip go2rtc -d /usr/local/bin/ && \
+    GO2RTC_ARCH=$([ "$FREEBSD_ARCH" = "aarch64" ] && echo arm64 || echo "$FREEBSD_ARCH") && \
+    fetch -o /tmp/go2rtc.tar.gz \
+        "https://github.com/AlexxIT/go2rtc/releases/download/${GO2RTC_VERSION}/go2rtc_freebsd_${GO2RTC_ARCH}.tar.gz" && \
+    tar -xzf /tmp/go2rtc.tar.gz -C /tmp && \
+    mv "/tmp/go2rtc_freebsd_${GO2RTC_ARCH}" /usr/local/bin/go2rtc && \
     chmod +x /usr/local/bin/go2rtc && \
-    rm /tmp/go2rtc.zip
+    /usr/local/bin/go2rtc --version && \
+    rm /tmp/go2rtc.tar.gz
 
 # Create venv and install HA using full source for correct requirement resolution
 RUN uv venv --python 3.14 /opt/hass && \
