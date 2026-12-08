@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-03T12:13:06Z",
+  "generated": "2026-12-08T12:25:54Z",
   "image": "home-assistant",
   "tags": {
     "latest": {
-      "app_version": "2026.12.0",
+      "app_version": "2026.12.1",
       "arch": "amd64",
-      "generated": "2026-12-03T12:08:09Z",
+      "generated": "2026-12-08T12:21:42Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -84,7 +84,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-kerberos-lib",
-            "version": "15.1"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -224,7 +224,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.1p7"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -259,7 +259,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-utilities",
-            "version": "15.1p4"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -407,7 +407,7 @@
               "MIT"
             ],
             "name": "fontconfig",
-            "version": "2.18.3_1,1"
+            "version": "2.18.4,1"
           },
           {
             "licenses": [
@@ -489,7 +489,7 @@
               "MIT"
             ],
             "name": "harfbuzz",
-            "version": "15.0.0_1"
+            "version": "15.2.0_1"
           },
           {
             "licenses": [
@@ -519,7 +519,7 @@
               "MIT"
             ],
             "name": "jq",
-            "version": "1.8.2"
+            "version": "1.8.2_1"
           },
           {
             "licenses": [
@@ -750,7 +750,7 @@
               "BSD2CLAUSE"
             ],
             "name": "oniguruma",
-            "version": "6.9.10"
+            "version": "6.9.10_1"
           },
           {
             "licenses": [
@@ -873,7 +873,7 @@
               "BSD3CLAUSE"
             ],
             "name": "svt-av1",
-            "version": "4.3.0"
+            "version": "4.3.1"
           },
           {
             "licenses": [
@@ -1133,7 +1133,7 @@
           {
             "name": "DoorBirdPy",
             "purl": "",
-            "version": "3.0.13"
+            "version": "3.0.14"
           },
           {
             "name": "Events",
@@ -1773,7 +1773,7 @@
           {
             "name": "aiohue",
             "purl": "",
-            "version": "4.9.2"
+            "version": "4.9.3"
           },
           {
             "name": "aioimaplib",
@@ -1783,7 +1783,7 @@
           {
             "name": "aioimmich",
             "purl": "",
-            "version": "0.18.0"
+            "version": "0.19.0"
           },
           {
             "name": "aioindiallsky",
@@ -1793,7 +1793,7 @@
           {
             "name": "aioipp",
             "purl": "",
-            "version": "0.21.2"
+            "version": "0.22.0"
           },
           {
             "name": "aioitertools",
@@ -1928,7 +1928,7 @@
           {
             "name": "aioproxmox",
             "purl": "",
-            "version": "0.1.5"
+            "version": "0.2.1"
           },
           {
             "name": "aioptdevices",
@@ -2018,7 +2018,7 @@
           {
             "name": "aioshelly",
             "purl": "",
-            "version": "14.7.0"
+            "version": "14.8.0"
           },
           {
             "name": "aiosignal",
@@ -2073,7 +2073,7 @@
           {
             "name": "aioswitcher",
             "purl": "",
-            "version": "6.7.0"
+            "version": "6.8.0"
           },
           {
             "name": "aiosyncthing",
@@ -2773,7 +2773,7 @@
           {
             "name": "bosch-shc-camera-client",
             "purl": "",
-            "version": "0.7.0"
+            "version": "0.8.3"
           },
           {
             "name": "boschshcpy",
@@ -3528,7 +3528,7 @@
           {
             "name": "fido2",
             "purl": "",
-            "version": "2.2.1"
+            "version": "2.3.0"
           },
           {
             "name": "file-read-backwards",
@@ -3808,7 +3808,7 @@
           {
             "name": "google-api-core",
             "purl": "",
-            "version": "2.45.0"
+            "version": "2.46.0"
           },
           {
             "name": "google-api-python-client",
@@ -3818,7 +3818,7 @@
           {
             "name": "google-auth",
             "purl": "",
-            "version": "2.63.2"
+            "version": "2.63.3"
           },
           {
             "name": "google-auth-httplib2",
@@ -3833,12 +3833,12 @@
           {
             "name": "google-cloud-core",
             "purl": "",
-            "version": "2.8.0"
+            "version": "2.9.0"
           },
           {
             "name": "google-cloud-firestore",
             "purl": "",
-            "version": "2.34.1"
+            "version": "2.34.2"
           },
           {
             "name": "google-cloud-pubsub",
@@ -4158,7 +4158,7 @@
           {
             "name": "home-assistant-frontend",
             "purl": "",
-            "version": "20261125.4"
+            "version": "20261125.5"
           },
           {
             "name": "home-assistant-intents",
@@ -4168,7 +4168,7 @@
           {
             "name": "homeassistant",
             "purl": "",
-            "version": "2026.12.0"
+            "version": "2026.12.1"
           },
           {
             "name": "homekit-audio-proxy",
@@ -4263,7 +4263,7 @@
           {
             "name": "humanfriendly",
             "purl": "",
-            "version": "10.0"
+            "version": "10.1"
           },
           {
             "name": "huum",
@@ -4333,7 +4333,7 @@
           {
             "name": "idna",
             "purl": "",
-            "version": "3.20"
+            "version": "3.21"
           },
           {
             "name": "idrive-e2-client",
@@ -4423,7 +4423,7 @@
           {
             "name": "infrared-protocols",
             "purl": "",
-            "version": "10.8.0"
+            "version": "10.9.0"
           },
           {
             "name": "inkbird-ble",
@@ -4608,7 +4608,7 @@
           {
             "name": "jsonrpc-websocket",
             "purl": "",
-            "version": "4.1.0"
+            "version": "4.1.1"
           },
           {
             "name": "jsonschema",
@@ -4693,7 +4693,7 @@
           {
             "name": "knx_frontend",
             "purl": "",
-            "version": "2026.11.29.210756"
+            "version": "2026.12.3.95500"
           },
           {
             "name": "krakenex",
@@ -5448,17 +5448,17 @@
           {
             "name": "opentelemetry-api",
             "purl": "",
-            "version": "1.45.3"
+            "version": "1.46.1"
           },
           {
             "name": "opentelemetry-sdk",
             "purl": "",
-            "version": "1.45.3"
+            "version": "1.46.1"
           },
           {
             "name": "opentelemetry-semantic-conventions",
             "purl": "",
-            "version": "0.66b3"
+            "version": "0.67b1"
           },
           {
             "name": "openwebifpy",
@@ -5893,7 +5893,7 @@
           {
             "name": "pyEmby",
             "purl": "",
-            "version": "1.10"
+            "version": "1.11"
           },
           {
             "name": "pyHik",
@@ -7143,7 +7143,7 @@
           {
             "name": "python-duco-connectivity",
             "purl": "",
-            "version": "0.18.0"
+            "version": "0.19.0"
           },
           {
             "name": "python-ecobee-api",
@@ -7203,12 +7203,12 @@
           {
             "name": "python-homewizard-energy",
             "purl": "",
-            "version": "10.4.0"
+            "version": "10.4.1"
           },
           {
             "name": "python-hotspring",
             "purl": "",
-            "version": "5.0.1"
+            "version": "5.0.2"
           },
           {
             "name": "python-hpilo",
@@ -7278,7 +7278,7 @@
           {
             "name": "python-picnic-api2",
             "purl": "",
-            "version": "2.0.2"
+            "version": "2.0.4"
           },
           {
             "name": "python-pooldose",
@@ -7633,7 +7633,7 @@
           {
             "name": "regex",
             "purl": "",
-            "version": "2026.12.2"
+            "version": "2026.12.6"
           },
           {
             "name": "renault-api",
@@ -7648,7 +7648,7 @@
           {
             "name": "reolink_aio",
             "purl": "",
-            "version": "0.23.2"
+            "version": "0.23.3"
           },
           {
             "name": "requests",
@@ -7818,7 +7818,7 @@
           {
             "name": "semver",
             "purl": "",
-            "version": "3.2.0"
+            "version": "3.2.1"
           },
           {
             "name": "sendgrid",
@@ -8053,7 +8053,7 @@
           {
             "name": "solarlog_cli",
             "purl": "",
-            "version": "0.7.3"
+            "version": "0.7.4"
           },
           {
             "name": "solarman-opendata",
@@ -8558,7 +8558,7 @@
           {
             "name": "typeguard",
             "purl": "",
-            "version": "4.6.1"
+            "version": "4.7.0"
           },
           {
             "name": "typer",
@@ -8573,7 +8573,7 @@
           {
             "name": "types-pytz",
             "purl": "",
-            "version": "2026.6.0.20261202"
+            "version": "2026.6.0.20261206"
           },
           {
             "name": "typing-inspect",
@@ -8718,7 +8718,7 @@
           {
             "name": "uvicorn",
             "purl": "",
-            "version": "0.55.0"
+            "version": "0.56.0"
           },
           {
             "name": "vacuum-map-parser-base",
@@ -8868,7 +8868,7 @@
           {
             "name": "wcwidth",
             "purl": "",
-            "version": "0.9.5"
+            "version": "0.9.6"
           },
           {
             "name": "weatherflow4py",
