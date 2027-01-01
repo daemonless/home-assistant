@@ -3,7 +3,7 @@ name: home-assistant
 x-daemonless:
   title: "Home Assistant"
   icon: ":material-apps:"
-  category: "Utilities"
+  category: "Automation & Comms"
   description: "Open source home automation that puts local control and privacy first."
   upstream_url: "https://github.com/daemonless/home-assistant"
   web_url: "https://www.home-assistant.io/"
